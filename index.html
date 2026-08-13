@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="stylesheet" href="./styles/fonts.css">
+  <link rel="stylesheet" href="./styles/media.css">
+  <link rel="icon" href="./img/favicon.svg">
+  <title>Dunyo</title>
+</head>
+
+<body>
+
+  <header class="header">
+
+    <input type="checkbox" id="nav-toggle" class="nav__toggle">
+
+    <div class="header__top container">
+      <a href="#!" class="logo"><img src="./img/logo.png" alt="Dunyo"></a>
+
+      <label class="header__search">
+        <input type="text" placeholder="Search for news …">
+      </label>
+
+      <div class="header__actions">
+        <button class="header__lang">En</button>
+        <a href="#!" class="header__btn">Contacts</a>
+
+        <label for="nav-toggle" class="header__burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <ul class="nav__list container">
+        <li><a href="#!" class="nav__list_link">Uzbekistan</a></li>
+        <li><a href="#!" class="nav__list_link">Politics</a></li>
+        <li><a href="#!" class="nav__list_link nav__list_link_active">News</a></li>
+        <li><a href="#!" class="nav__list_link">World</a></li>
+        <li><a href="#!" class="nav__list_link">Economy</a></li>
+        <li><a href="#!" class="nav__list_link">Cultures</a></li>
+        <li><a href="#!" class="nav__list_link">Diaspora</a></li>
+        <li><a href="#!" class="nav__list_link">Interactive</a></li>
+        <li><a href="#!" class="nav__list_link nav__list_link_highlight">Independence 34</a></li>
+      </ul>
+    </nav>
+
+  </header>
+
+  <main class="main">
+
+    <section class="hero container">
+
+      <article class="hero__small">
+        <img src="./img/hero-handshake-small.png" alt="">
+        <span class="hero__small_date">13 July, 2025</span>
+        <h3 class="hero__small_title">‘Global Protests Erupt Over Climate Inaction’</h3>
+        <div class="hero__tags">
+          <a href="#!" class="hero__tag">#Country</a>
+          <a href="#!" class="hero__tag">#Presidents</a>
+        </div>
+      </article>
+
+      <article class="hero__big">
+        <img src="./img/hero-president-main.png" alt="">
+        <div class="hero__big_inner">
+          <span class="hero__big_date">July 14, 2025</span>
+          <h1 class="hero__big_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h1>
+        </div>
+      </article>
+
+      <ul class="hero__list">
+        <li>
+          <span class="hero__list_date">July 12, 2025</span>
+          <h4 class="hero__list_title">Education Reform to Digitize All High Schools b&hellip;</h4>
+          <div class="hero__tags">
+            <a href="#!" class="hero__tag">#Country</a>
+            <a href="#!" class="hero__tag">#Presidents</a>
+          </div>
+        </li>
+        <li>
+          <span class="hero__list_date">July 12, 2025</span>
+          <h4 class="hero__list_title">Education Reform to Digitize All High Schools b&hellip;</h4>
+          <div class="hero__tags">
+            <a href="#!" class="hero__tag">#Country</a>
+            <a href="#!" class="hero__tag">#Presidents</a>
+          </div>
+        </li>
+        <li>
+          <span class="hero__list_date">July 12, 2025</span>
+          <h4 class="hero__list_title">Education Reform to Digitize All High Schools b&hellip;</h4>
+          <div class="hero__tags">
+            <a href="#!" class="hero__tag">#Country</a>
+            <a href="#!" class="hero__tag">#Presidents</a>
+          </div>
+        </li>
+        <li>
+          <span class="hero__list_date">July 12, 2025</span>
+          <h4 class="hero__list_title">Education Reform to Digitize All High Schools b&hellip;</h4>
+          <div class="hero__tags">
+            <a href="#!" class="hero__tag">#Country</a>
+            <a href="#!" class="hero__tag">#Presidents</a>
+          </div>
+        </li>
+      </ul>
+
+    </section>
+
+    <section class="news container">
+
+      <div class="news__group">
+        <div class="news__head">
+          <h2 class="news__head_title">News by countries</h2>
+          <a href="#!" class="news__head_arrow">&rarr;</a>
+        </div>
+
+        <div class="news__grid">
+          <div class="news__unit">
+            <article class="news__card">
+              <img src="./img/country-1.png" alt="">
+              <span class="news__card_date">July 14, 2025</span>
+              <h3 class="news__card_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h3>
+              <div class="hero__tags">
+                <a href="#!" class="hero__tag">#Country</a>
+                <a href="#!" class="hero__tag">#Presidents</a>
+              </div>
+            </article>
+            <ul class="news__list">
+              <li><a href="#!" class="news__list_link">Education Reform to Digitize All High Schools by 2027</a></li>
+              <li><a href="#!" class="news__list_link">‘Global Protests Erupt Over Climate Inaction’</a></li>
+              <li><a href="#!" class="news__list_link">‘Tashkent Becomes Regional Hub for Startups’</a></li>
+            </ul>
+          </div>
+
+          <div class="news__unit">
+            <article class="news__card">
+              <img src="./img/country-2.png" alt="">
+              <span class="news__card_date">July 14, 2025</span>
+              <h3 class="news__card_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h3>
+              <div class="hero__tags">
+                <a href="#!" class="hero__tag">#Culture</a>
+                <a href="#!" class="hero__tag">#Agreements</a>
+              </div>
+            </article>
+            <ul class="news__list">
+              <li><a href="#!" class="news__list_link">‘Global Protests Erupt Over Climate Inaction’</a></li>
+              <li><a href="#!" class="news__list_link">‘Tashkent Becomes Regional Hub for Startups’</a></li>
+              <li><a href="#!" class="news__list_link">Education Reform to Digitize All High Schools by 2027</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="news__group">
+        <div class="news__head">
+          <h2 class="news__head_title">Sport News</h2>
+          <a href="#!" class="news__head_arrow">&rarr;</a>
+        </div>
+
+        <div class="news__grid">
+          <div class="news__unit">
+            <article class="news__card">
+              <img src="./img/sport-1.png" alt="">
+              <span class="news__card_date">July 14, 2025</span>
+              <h3 class="news__card_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h3>
+              <div class="hero__tags">
+                <a href="#!" class="hero__tag">#Technology</a>
+                <a href="#!" class="hero__tag">#AI</a>
+              </div>
+            </article>
+            <ul class="news__list">
+              <li><a href="#!" class="news__list_link">Education Reform to Digitize All High Schools by 2027</a></li>
+              <li><a href="#!" class="news__list_link">‘Global Protests Erupt Over Climate Inaction’</a></li>
+              <li><a href="#!" class="news__list_link">‘Tashkent Becomes Regional Hub for Startups’</a></li>
+            </ul>
+          </div>
+
+          <div class="news__unit">
+            <article class="news__card">
+              <img src="./img/sport-2.png" alt="">
+              <span class="news__card_date">July 14, 2025</span>
+              <h3 class="news__card_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h3>
+              <div class="hero__tags">
+                <a href="#!" class="hero__tag">#People</a>
+                <a href="#!" class="hero__tag">#Meetings</a>
+              </div>
+            </article>
+            <ul class="news__list">
+              <li><a href="#!" class="news__list_link">‘Global Protests Erupt Over Climate Inaction’</a></li>
+              <li><a href="#!" class="news__list_link">‘Tashkent Becomes Regional Hub for Startups’</a></li>
+              <li><a href="#!" class="news__list_link">Education Reform to Digitize All High Schools by 2027</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="live container">
+      <div class="live__panel">
+
+        <div class="live__marquee live__marquee_top">
+          <span>News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;</span>
+          <span>News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;</span>
+        </div>
+
+        <div class="live__marquee live__marquee_bottom">
+          <span>Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;</span>
+          <span>Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;Breaking News&nbsp;&nbsp;News&nbsp;&nbsp;</span>
+        </div>
+
+        <div class="live__player">
+          <span class="live__badge">Live TV</span>
+          <img src="./img/livetv-main.png" alt="">
+          <span class="live__play"></span>
+        </div>
+
+        <div class="live__videos">
+          <article class="live__video">
+            <img src="./img/livetv-thumb-1.png" alt="">
+            <span class="live__video_play"></span>
+            <p class="live__video_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</p>
+          </article>
+          <article class="live__video">
+            <img src="./img/livetv-thumb-2.png" alt="">
+            <span class="live__video_play"></span>
+            <p class="live__video_title">‘Uzbekistan&rsquo;s Economy Grows 5.3% in Q2’</p>
+          </article>
+          <article class="live__video">
+            <img src="./img/livetv-thumb-3.png" alt="">
+            <span class="live__video_play"></span>
+            <p class="live__video_title">‘Tashkent Becomes Regional Hub for Startups’</p>
+          </article>
+          <article class="live__video">
+            <img src="./img/livetv-thumb-4.png" alt="">
+            <span class="live__video_play"></span>
+            <p class="live__video_title">‘Global Protests Erupt Over Climate Inaction’</p>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="ad container">
+      <div class="ad__banner">
+        <span class="ad__badge">Ads</span>
+        <img src="./img/ads-tech-banner.png" alt="">
+      </div>
+    </section>
+
+    <section class="latest container">
+      <div class="latest__head">
+        <h2 class="latest__head_title">Latest News</h2>
+        <a href="#!" class="latest__head_link">See all</a>
+      </div>
+
+      <div class="latest__grid">
+        <article class="latest__card">
+          <img src="./img/latest-1.png" alt="">
+          <span class="latest__card_date">July 14, 2025</span>
+          <h3 class="latest__card_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h3>
+          <span class="latest__card_meta">Politics &middot; 4 min read</span>
+        </article>
+        <article class="latest__card">
+          <img src="./img/latest-2.png" alt="">
+          <span class="latest__card_date">15 July, 2025</span>
+          <h3 class="latest__card_title">‘Uzbekistan&rsquo;s Economy Grows 5.3% in Q2’</h3>
+          <span class="latest__card_meta">Economy &middot; 3 min read</span>
+        </article>
+        <article class="latest__card latest__card_ad">
+          <img src="./img/latest-3.png" alt="">
+        </article>
+        <article class="latest__card">
+          <img src="./img/latest-4.png" alt="">
+          <span class="latest__card_date">13 July, 2025</span>
+          <h3 class="latest__card_title">‘Tashkent Becomes Regional Hub for Startups’</h3>
+          <span class="latest__card_meta">Technology &middot; 5 min read</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="read container">
+      <div class="read__head">
+        <h2 class="read__head_title">Must Read</h2>
+        <a href="#!" class="read__head_link">See all</a>
+      </div>
+
+      <div class="read__grid">
+        <ul class="read__list">
+          <li>
+            <span class="read__list_date">July 12, 2025</span>
+            <a href="#!" class="read__list_title">Education Reform to Digitize All High Schools b&hellip;</a>
+            <div class="hero__tags">
+              <a href="#!" class="hero__tag">#Country</a>
+              <a href="#!" class="hero__tag">#Presidents</a>
+            </div>
+          </li>
+          <li>
+            <span class="read__list_date">July 12, 2025</span>
+            <a href="#!" class="read__list_title">Education Reform to Digitize All High Schools b&hellip;</a>
+            <div class="hero__tags">
+              <a href="#!" class="hero__tag">#Country</a>
+              <a href="#!" class="hero__tag">#Presidents</a>
+            </div>
+          </li>
+          <li>
+            <span class="read__list_date">July 12, 2025</span>
+            <a href="#!" class="read__list_title">Education Reform to Digitize All High Schools b&hellip;</a>
+            <div class="hero__tags">
+              <a href="#!" class="hero__tag">#Country</a>
+              <a href="#!" class="hero__tag">#Presidents</a>
+            </div>
+          </li>
+          <li>
+            <span class="read__list_date">July 12, 2025</span>
+            <a href="#!" class="read__list_title">Education Reform to Digitize All High Schools b&hellip;</a>
+            <div class="hero__tags">
+              <a href="#!" class="hero__tag">#Country</a>
+              <a href="#!" class="hero__tag">#Presidents</a>
+            </div>
+          </li>
+        </ul>
+
+        <article class="read__main">
+          <img src="./img/mustread-main.png" alt="">
+        </article>
+
+        <aside class="read__ad">
+          <img src="./img/ads-square.png" alt="">
+        </aside>
+      </div>
+    </section>
+
+    <section class="news container">
+
+      <div class="news__group">
+        <div class="news__head">
+          <h2 class="news__head_title">News by countries</h2>
+          <a href="#!" class="news__head_arrow">&rarr;</a>
+        </div>
+
+        <div class="news__grid">
+          <div class="news__unit">
+            <article class="news__card">
+              <img src="./img/country-1.png" alt="">
+              <span class="news__card_date">July 14, 2025</span>
+              <h3 class="news__card_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h3>
+              <div class="hero__tags">
+                <a href="#!" class="hero__tag">#Country</a>
+                <a href="#!" class="hero__tag">#Presidents</a>
+              </div>
+            </article>
+            <ul class="news__list">
+              <li><a href="#!" class="news__list_link">Education Reform to Digitize All High Schools by 2027</a></li>
+              <li><a href="#!" class="news__list_link">‘Global Protests Erupt Over Climate Inaction’</a></li>
+              <li><a href="#!" class="news__list_link">‘Tashkent Becomes Regional Hub for Startups’</a></li>
+            </ul>
+          </div>
+
+          <div class="news__unit">
+            <article class="news__card">
+              <img src="./img/country-2.png" alt="">
+              <span class="news__card_date">July 14, 2025</span>
+              <h3 class="news__card_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h3>
+              <div class="hero__tags">
+                <a href="#!" class="hero__tag">#Culture</a>
+                <a href="#!" class="hero__tag">#Agreements</a>
+              </div>
+            </article>
+            <ul class="news__list">
+              <li><a href="#!" class="news__list_link">‘Global Protests Erupt Over Climate Inaction’</a></li>
+              <li><a href="#!" class="news__list_link">‘Tashkent Becomes Regional Hub for Startups’</a></li>
+              <li><a href="#!" class="news__list_link">Education Reform to Digitize All High Schools by 2027</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="news__group">
+        <div class="news__head">
+          <h2 class="news__head_title">Sport News</h2>
+          <a href="#!" class="news__head_arrow">&rarr;</a>
+        </div>
+
+        <div class="news__grid">
+          <div class="news__unit">
+            <article class="news__card">
+              <img src="./img/sport-1.png" alt="">
+              <span class="news__card_date">July 14, 2025</span>
+              <h3 class="news__card_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h3>
+              <div class="hero__tags">
+                <a href="#!" class="hero__tag">#Technology</a>
+                <a href="#!" class="hero__tag">#AI</a>
+              </div>
+            </article>
+            <ul class="news__list">
+              <li><a href="#!" class="news__list_link">Education Reform to Digitize All High Schools by 2027</a></li>
+              <li><a href="#!" class="news__list_link">‘Global Protests Erupt Over Climate Inaction’</a></li>
+              <li><a href="#!" class="news__list_link">‘Tashkent Becomes Regional Hub for Startups’</a></li>
+            </ul>
+          </div>
+
+          <div class="news__unit">
+            <article class="news__card">
+              <img src="./img/sport-2.png" alt="">
+              <span class="news__card_date">July 14, 2025</span>
+              <h3 class="news__card_title">‘Explosion Reported in Tashkent&rsquo;s Central District’</h3>
+              <div class="hero__tags">
+                <a href="#!" class="hero__tag">#People</a>
+                <a href="#!" class="hero__tag">#Meetings</a>
+              </div>
+            </article>
+            <ul class="news__list">
+              <li><a href="#!" class="news__list_link">‘Global Protests Erupt Over Climate Inaction’</a></li>
+              <li><a href="#!" class="news__list_link">‘Tashkent Becomes Regional Hub for Startups’</a></li>
+              <li><a href="#!" class="news__list_link">Education Reform to Digitize All High Schools by 2027</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner container">
+
+      <div class="footer__brand">
+        <a href="#!" class="logo"><img src="./img/logo.png" alt="Dunyo"></a>
+        <p class="footer__text">Initial reports confirm minor injuries; police and investigating the cause.</p>
+
+        <div class="footer__socials">
+          <a href="#!" class="footer__social"></a>
+          <a href="#!" class="footer__social"></a>
+          <a href="#!" class="footer__social"></a>
+          <a href="#!" class="footer__social"></a>
+        </div>
+      </div>
+
+      <div class="footer__stack">
+        <nav class="footer__col">
+          <h4 class="footer__col_title">Uzbekistan today</h4>
+          <ul class="footer__list">
+            <li><a href="#!" class="footer__list_link">Politics</a></li>
+            <li><a href="#!" class="footer__list_link">Government</a></li>
+            <li><a href="#!" class="footer__list_link">President</a></li>
+            <li><a href="#!" class="footer__list_link">Dates</a></li>
+            <li><a href="#!" class="footer__list_link">Parliament</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col">
+          <h4 class="footer__col_title">Diplomacy</h4>
+          <ul class="footer__list">
+            <li><a href="#!" class="footer__list_link">News of the MFA</a></li>
+            <li><a href="#!" class="footer__list_link">Ministrial meetings</a></li>
+            <li><a href="#!" class="footer__list_link">Events and speeches</a></li>
+            <li><a href="#!" class="footer__list_link">Diplomatic agenda</a></li>
+            <li><a href="#!" class="footer__list_link">Appointments</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer__stack">
+        <nav class="footer__col">
+          <h4 class="footer__col_title">Diplomacy</h4>
+          <ul class="footer__list">
+            <li><a href="#!" class="footer__list_link">News of the MFA</a></li>
+            <li><a href="#!" class="footer__list_link">Ministrial meetings</a></li>
+            <li><a href="#!" class="footer__list_link">Events and speeches</a></li>
+            <li><a href="#!" class="footer__list_link">Diplomatic agenda</a></li>
+            <li><a href="#!" class="footer__list_link">Appointments</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col">
+          <h4 class="footer__col_title">Uzbekistan today</h4>
+          <ul class="footer__list">
+            <li><a href="#!" class="footer__list_link">Politics</a></li>
+            <li><a href="#!" class="footer__list_link">Government</a></li>
+            <li><a href="#!" class="footer__list_link">President</a></li>
+            <li><a href="#!" class="footer__list_link">Dates</a></li>
+            <li><a href="#!" class="footer__list_link">Parliament</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="footer__stack">
+        <nav class="footer__col">
+          <h4 class="footer__col_title">Diplomacy</h4>
+          <ul class="footer__list">
+            <li><a href="#!" class="footer__list_link">News of the MFA</a></li>
+            <li><a href="#!" class="footer__list_link">Ministrial meetings</a></li>
+            <li><a href="#!" class="footer__list_link">Events and speeches</a></li>
+            <li><a href="#!" class="footer__list_link">Diplomatic agenda</a></li>
+            <li><a href="#!" class="footer__list_link">Appointments</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer__col">
+          <h4 class="footer__col_title">Diplomacy</h4>
+          <ul class="footer__list">
+            <li><a href="#!" class="footer__list_link">News of the MFA</a></li>
+            <li><a href="#!" class="footer__list_link">Ministrial meetings</a></li>
+            <li><a href="#!" class="footer__list_link">Events and speeches</a></li>
+            <li><a href="#!" class="footer__list_link">Diplomatic agenda</a></li>
+            <li><a href="#!" class="footer__list_link">Appointments</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="footer__col">
+        <h4 class="footer__col_title">News</h4>
+        <ul class="footer__list">
+          <li><a href="#!" class="footer__list_link">Fact</a></li>
+          <li><a href="#!" class="footer__list_link">Society</a></li>
+          <li><a href="#!" class="footer__list_link">Events</a></li>
+          <li><a href="#!" class="footer__list_link">Culture</a></li>
+          <li><a href="#!" class="footer__list_link">Ecology</a></li>
+          <li><a href="#!" class="footer__list_link">Sport</a></li>
+          <li><a href="#!" class="footer__list_link">Exclusive</a></li>
+          <li><a href="#!" class="footer__list_link">May 9</a></li>
+          <li><a href="#!" class="footer__list_link">Comments</a></li>
+          <li><a href="#!" class="footer__list_link">IA &lsquo;Dunyo&rsquo; reportage</a></li>
+          <li><a href="#!" class="footer__list_link">History</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="footer__bottom container">
+      <p>&copy; Copyright 2025. Dunyo</p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

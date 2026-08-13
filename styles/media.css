@@ -1,0 +1,153 @@
+@media (max-width:1400px) {}
+
+@media (max-width:1200px) {
+
+  .hero {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero__list {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .hero__list li {
+    flex: 1 1 220px;
+    border-bottom: none;
+    border-top: 1px solid #e5e8ee;
+    padding-top: 14px;
+  }
+
+  .footer__inner {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+@media (max-width:992px) {
+
+  .header__top {
+    flex-wrap: wrap;
+  }
+
+  .header__search {
+    order: 3;
+    max-width: none;
+    flex-basis: 100%;
+  }
+
+  .header__burger {
+    display: flex;
+  }
+
+  .nav {
+    max-height: 0;
+    overflow: hidden;
+    transition: 0.3s ease;
+  }
+
+  .nav__toggle:checked~.nav {
+    max-height: 480px;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    gap: 0;
+    padding: 8px 15px 16px;
+  }
+
+  .nav__list_link {
+    padding: 10px 0;
+    border-bottom: 1px solid #e5e8ee;
+    width: 100%;
+  }
+
+  .nav__list_link_highlight {
+    margin-left: 0;
+  }
+
+  .news {
+    grid-template-columns: 1fr;
+  }
+
+  .live__videos {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .latest__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .read__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .read__ad {
+    max-width: 320px;
+  }
+
+}
+
+@media (max-width:768px) {
+
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 24px 15px;
+  }
+
+  .hero__small {
+    order: 2;
+  }
+
+  .hero__big {
+    order: 1;
+    min-height: 320px;
+  }
+
+  .hero__list {
+    order: 3;
+  }
+
+  .live__panel {
+    padding: 24px 15px;
+  }
+
+  .live__marquee span {
+    font-size: 60px;
+  }
+
+  .footer__inner {
+    grid-template-columns: 1fr;
+    padding: 32px 15px 16px;
+  }
+
+}
+
+@media (max-width:576px) {
+
+  .nav__list_link_highlight {
+    display: none;
+  }
+
+  .news__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .live__videos {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .latest__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__big_title {
+    font-size: 22px;
+  }
+
+}
+
+@media (max-width:390px) {}
